@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+allure-results/
+allure-report/
+test-results/
+screenshots/
+videos/
+logs/
+.cache/
+.DS_Store
